@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dimensional analysis practice generator</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="favicon.png">
+        <style>
+            .fr { display: inline-flex; flex-direction: column; align-items: stretch; text-align: center; vertical-align: middle; }
+            .fr>span:first-child { border-bottom: 1px solid; padding: 0 .3em; }
+            .fr>span:last-child { padding: 0 .3em; }
+            #eq { font-size: 2em; }
+        </style>
+    </head>
+    <body>
+        <h1>Dimensional analysis practice generator</h1>
+        <noscript>The practice problem generator needs JavaScript.</noscript>
+        <p>Solve for the dimensions (units) of <var>A</var> in the equation below.
+        Refresh the page for a new problem.</p>
+        <div id="eq"></div>
+        <p><input id="in" autofocus autocomplete="off" spellcheck="false"> <button id="go">Check</button></p>
+        <ul id="log"></ul>
+        <p>Arrange your units into a single quotient, like "kg / s" or "J / A^2".
+        If there's no denominator, don't include a slash, as in "J s" for joule-seconds.
+        If there's no numerator, don't include anything before the slash, as in "/kg" for reciprocal kilograms.</p>
+        <p>You can enter as many forms of the answer as you like, and each will be marked right or wrong.
+        Try to find the simplest form.</p>
+        <details><summary>Variables and constants have usual meanings (click to expand reference)</summary>
+        <table id="varkey"><tr><th>name</th><th>dimensions</th></tr></table></details>
+        <script src="units.js"></script>
+        <footer><i>Updated 2026-12-16</i> - <a href="index.html">homepage</a></footer>
+    </body>
+</html>
